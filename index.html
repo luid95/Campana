@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Productividad Dev — Preventa</title>
+  <meta name="description" content="Curso para desarrolladores: aumenta tu productividad con técnicas probadas. Inscríbete para la preventa y recibe descuento." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.png" alt="Logo Productividad Dev" class="logo" />
+        <span class="brand-name">Productividad Dev</span>
+      </div>
+
+      <nav role="navigation" aria-label="Navegación principal" class="main-nav">
+        <ul>
+          <li><a href="#beneficios">Beneficios</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#registro">Registro</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <h1 id="hero-title">Domina tu tiempo. <br>Construye más en menos.</h1>
+          <p class="lead">Preventa: curso intensivo para desarrolladores que quieren elevar su productividad. Cupos limitados.</p>
+
+          <!-- CTA simple: email + boton -->
+          <form id="cta-form" class="cta-form" aria-label="Formulario rapido de preventa">
+            <label for="cta-email" class="sr-only">Correo electrónico</label>
+            <input id="cta-email" name="email" type="email" placeholder="Tu correo" required aria-required="true">
+            <button type="submit" class="btn btn-primary">Quiero el descuento</button>
+          </form>
+
+          <p class="note">Sin cargos. Solo te avisaremos sobre la preventa.</p>
+        </div>
+
+        <div class="hero-media" aria-hidden="true">
+          <!-- imagen ilustrativa -->
+          <img src="images/hero-dev.png" alt="">
+        </div>
+      </div>
+    </section>
+
+    <!-- BENEFICIOS -->
+    <section id="beneficios" class="section" aria-labelledby="beneficios-title">
+      <div class="container">
+        <h2 id="beneficios-title">Qué vas a lograr</h2>
+        <div class="grid grid-3">
+          <article class="card" aria-labelledby="b1">
+            <h3 id="b1">Rendimiento real</h3>
+            <p>Aprende rutinas y herramientas para producir más con menos esfuerzo.</p>
+          </article>
+          <article class="card" aria-labelledby="b2">
+            <h3 id="b2">Gestión del tiempo</h3>
+            <p>Técnicas prácticas: Pomodoro avanzado, batching, y automatización de tareas.</p>
+          </article>
+          <article class="card" aria-labelledby="b3">
+            <h3 id="b3">Focus y bienestar</h3>
+            <p>Evita burnouts y mantén un ritmo sostenible.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section id="testimonios" class="section" aria-labelledby="testimonios-title">
+      <div class="container">
+        <h2 id="testimonios-title">Lo que dicen</h2>
+        <div class="testimonials" role="region" aria-label="Testimonios de alumnos">
+          <blockquote class="testimonial" aria-label="Testimonio 1">
+            <p>“Este curso transformó mi manera de trabajar. Más focus, menos distracción.”</p>
+            <cite>- Laura, Fullstack</cite>
+          </blockquote>
+          <blockquote class="testimonial" aria-label="Testimonio 2">
+            <p>“Mis sprints son ahora más productivos. Lo recomiendo 100%.”</p>
+            <cite>- Carlos, Backend</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMULARIO DETALLADO -->
+    <section id="registro" class="section" aria-labelledby="registro-title">
+      <div class="container">
+        <h2 id="registro-title">Regístrate para la preventa</h2>
+        <form id="lead-form" class="lead-form" novalidate aria-describedby="form-note">
+          <div class="form-row">
+            <label for="name">Nombre completo</label>
+            <input id="name" name="name" type="text" required>
+          </div>
+
+          <div class="form-row">
+            <label for="email">Correo electrónico</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+
+          <div class="form-row">
+            <label for="role">¿Cuál es tu rol?</label>
+            <select id="role" name="role" required>
+              <option value="">Selecciona...</option>
+              <option value="dev">Desarrollador</option>
+              <option value="manager">Manager</option>
+              <option value="other">Otro</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="consent" class="checkbox-label">
+              <input id="consent" name="consent" type="checkbox" required>
+              Deseo recibir información de la preventa (puedo cancelar en cualquier momento).
+            </label>
+          </div>
+
+          <p id="form-note" class="muted">Prometemos no compartir tu información.</p>
+
+          <button type="submit" class="btn btn-primary">Reservar mi lugar</button>
+        </form>
+
+        <div id="form-result" aria-live="polite" class="form-result" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo" class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Productividad Dev — <a href="#main">Ir al contenido</a></p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
